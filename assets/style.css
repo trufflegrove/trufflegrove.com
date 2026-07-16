@@ -1,0 +1,141 @@
+:root {
+  --bg: #faf8f4;
+  --ink: #2b2620;
+  --muted: #6f675c;
+  --accent: #5b4a36;
+  --rule: #e4ddd1;
+  --maxw: 42rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #191612;
+    --ink: #e8e2d8;
+    --muted: #a39a8c;
+    --accent: #c9b494;
+    --rule: #35302a;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 4rem 1.5rem 3rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+}
+
+a:hover {
+  border-bottom-color: var(--accent);
+}
+
+.wordmark {
+  font-size: 1.05rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border: none;
+}
+
+header.site {
+  margin-bottom: 3rem;
+}
+
+h1 {
+  font-size: 1.7rem;
+  font-weight: normal;
+  letter-spacing: 0.01em;
+  margin: 0 0 0.4rem;
+}
+
+.effective {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 0 0 2.2rem;
+}
+
+h2 {
+  font-size: 1.12rem;
+  font-weight: bold;
+  margin: 2.4rem 0 0.6rem;
+}
+
+p, li {
+  font-size: 1.02rem;
+}
+
+ul {
+  padding-left: 1.3rem;
+}
+
+footer.site {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 1.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.4rem;
+  align-items: baseline;
+}
+
+footer.site .spacer {
+  flex: 1;
+}
+
+/* landing page */
+.landing {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.landing main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding-top: 3rem;
+}
+
+.landing .wordmark {
+  font-size: 1.5rem;
+}
+
+.landing .tagline {
+  color: var(--muted);
+  margin: 1.6rem 0 0;
+  font-style: italic;
+}
+
+.landing .contact {
+  margin-top: 2.6rem;
+  font-size: 0.98rem;
+}
+
+.rule {
+  width: 3.5rem;
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 2.2rem auto 0;
+}
